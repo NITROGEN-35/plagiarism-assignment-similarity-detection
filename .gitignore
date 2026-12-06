@@ -1,0 +1,23 @@
+﻿# Environment and secrets
+.env
+.env.*
+!.env.example
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+# Editors and operating systems
+.vscode/
+.idea/
+*.log
+Thumbs.db
+.DS_Store
+# User uploads and generated embeddings
+/storage/uploads/*
+!/storage/uploads/.gitkeep
+/storage/embeddings/*
+!/storage/embeddings/.gitkeep
+# Personal/sample Word documents in the project root
+/*.docx
